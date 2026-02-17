@@ -1,0 +1,23 @@
+#heading1{
+    text-align: center;
+    color: aqua;
+    font-style: italic;
+    font-size: 60px;
+}
+
+img{
+    height: 500px;
+    width: 100%;
+    border-radius: 12px;
+
+}
+button{
+    background-color: aqua;
+    color: brown;
+    border: none;
+    border-radius: 12px;
+}
+button:hover{
+    background-color: aliceblue;
+
+}
